@@ -12,7 +12,7 @@
 
 ## ✨ Features
 
-- **🌐 Comprehensive Language Support**: Supports over 25 major world languages (English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese, Japanese, Russian, etc.).
+- **🌐 Comprehensive Language Support**: Supports 24 major world languages with automatic source-language detection (English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese, Japanese, Russian, and more).
 - **🔍 Intelligent Auto-Detection**: Automatically identifies the input language and displays an informative detection badge.
 - **🔄 Language Swap (⇄)**: Quickly switch source and target languages and transfer translated text back to the input area with one click.
 - **⚡ Resilient Multi-Engine Translation**:
@@ -43,7 +43,7 @@ CodeAlpha_LanguageTranslationTool/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YourUsername/CodeAlpha_LanguageTranslationTool.git
+git clone https://github.com/fahadayub56/CodeAlpha_LanguageTranslationTool.git
 cd CodeAlpha_LanguageTranslationTool
 ```
 
@@ -114,3 +114,5 @@ The application will launch and open in your default browser at `http://localhos
 ## 🤝 Acknowledgments
 
 Developed as part of the **CodeAlpha AI Internship Program** (Task 1: Language Translation Tool).
+
+- **GitHub**: [@fahadayub56](https://github.com/fahadayub56)
